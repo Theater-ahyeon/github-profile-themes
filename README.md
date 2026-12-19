@@ -6,6 +6,36 @@
 
 当前个人主页仍使用 Q 版菲比手账。本合集包含本次会话的三套菲比主题，以及四套 DeepSeek 梗图主题。
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+Seven GitHub profile themes: Phoebe and DeepSeek memes, light/dark palettes, verified upstream PR cards
+
+| | |
+| --- | --- |
+| Primary technology | Project repository |
+| Default branch | `main` |
+| Local start | `See the sections below for the project-specific entry point.` |
+
+### Repository map
+
+```text
+data/
+LICENSE
+previews/
+README.md
+scripts/
+sources/
+SOURCES.md
+themes/
+```
+
+### Documentation
+
+Continue with [LICENSE](LICENSE).
+
+---
 ## 主题速览
 
 | 主题 | 视觉方向 | 完整模板 | 完整预览 |
